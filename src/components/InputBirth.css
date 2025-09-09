@@ -1,0 +1,21 @@
+.InputBirth {
+  display: flex;
+  gap: 10px;
+}
+
+.InputBirth input {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid;
+  border-color: navy;
+  border-radius: 5px;
+}
+
+.InputBirth button {
+  cursor: pointer;
+  width: 60px;
+  border: 0;
+  background-color: rgb(37, 147, 255);
+  color: white;
+  border-radius: 5px;
+}
